@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonders Awaken Team Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one scrolling team notebook. Navy masthead, then stacked sections; the meeting road map is a numbered timeline. */
+:root{--ink:#1B2A49;--paper:#FFFFFF;--tint:#EAF4F4;--muted:#4A5568;--gold:#E0A526;--coral:#C8553D;--teal:#1F8A8A;--violet:#6B4E9B;--mast:#1B2A49;--mast-ink:#FFFFFF;--line:#D5E3E3;
+--display:"Zilla Slab","Bookman Old Style",Georgia,serif;--body:Lato,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#EEF2F8;--paper:#111A2E;--tint:#1B2A49;--muted:#AEB9CC;--gold:#EDB84A;--coral:#E27A63;--teal:#4DB8B8;--violet:#A48BD1;--mast:#0B1222;--line:#2C3D61;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#EEF2F8;--paper:#111A2E;--tint:#1B2A49;--muted:#AEB9CC;--gold:#EDB84A;--coral:#E27A63;--teal:#4DB8B8;--violet:#A48BD1;--mast:#0B1222;--line:#2C3D61;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+a{color:var(--teal)} a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.7rem;margin-bottom:6px}
+.lede{color:var(--muted);margin:0 0 20px;max-width:65ch}
+.eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{background:var(--mast);color:var(--mast-ink);padding:40px 0 28px}
+.mast h1{font-size:clamp(1.9rem,6vw,3rem);margin:8px 0 10px}
+.mast p{margin:0;color:#C9D3E6;max-width:60ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav a{color:var(--mast-ink);text-decoration:none;border:1px solid #47597F;border-radius:999px;padding:6px 14px;font-size:.9rem}
+nav a:hover{background:#2A3C63}
+</style>
+<header class="mast"><div class="wrap">
+<div class="eyebrow">Odyssey of the Mind 2026-27 · Problem 3 (Classics) · Division I</div>
+<h1>Wonders of the Ancient World Awaken</h1>
+<p>Our team hub. Everything we need in one place: the mission, the rules, what we do at each meeting, homework, and shows to watch.</p>
+<nav aria-label="Sections">
+<a href="#next">Meeting 2</a><a href="#homework">Homework 2</a><a href="#roadmap">Road map</a><a href="#slides">Slides</a><a href="#mission">Our mission</a><a href="#points">Points</a><a href="#videos">Videos</a><a href="#archive">Past meetings</a><a href="#grownups">For grown-ups</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+
+<style>
+.agenda{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.agenda li{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start;background:var(--tint);border-radius:12px;padding:14px 16px}
+.min{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--coral);font-variant-numeric:tabular-nums}
+.min small{display:block;font-family:var(--body);font-size:.7rem;font-weight:400;color:var(--muted)}
+.agenda h3{font-size:1.1rem;margin-bottom:2px}
+.agenda p{margin:0;color:var(--muted);font-size:.95rem}
+.when{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.when div{background:var(--mast);color:#fff;border-radius:12px;padding:12px 18px}
+.when b{display:block;font-family:var(--display);font-size:1.3rem;line-height:1.2}
+.when span{font-size:.8rem;color:#C9D3E6}
+.plan{margin:0;padding-left:22px;display:grid;gap:6px}
+</style>
+<section id="next">
+<span class="due">Coming up</span>
+<h2 style="margin-top:10px">Meeting 2: Lock in our wonders</h2>
+<p class="lede">By the end of this meeting, our 2 real wonders are locked in and we have started thinking about our own third wonder.</p>
+<div class="when">
+<div><span>Date</span><b>Sunday, December 20, 2026</b></div>
+<div><span>Time</span><b>3:00 PM</b></div>
+</div>
+<div class="hw">
+<strong>What we will do</strong>
+<ul class="plan">
+<li>Warm up with a quick Spontaneous problem</li>
+<li>Share our three ideas for an invented wonder</li>
+<li>Talk through the seven wonders and lock in our two</li>
+<li>Start shaping our own third wonder</li>
+</ul>
+<p style="margin:0">Come with Homework 2 done. It is the next thing on this page.</p>
+</div>
+</section>
+
+<style>
+.hw{background:var(--tint);border-radius:14px;padding:22px;display:grid;gap:14px}
+.hw ol{margin:0;padding-left:22px;display:grid;gap:8px}
+.due{display:inline-block;background:var(--gold);color:#1B2A49;font-weight:700;border-radius:999px;padding:3px 12px;font-size:.85rem}
+</style>
+<section id="homework">
+<h2>Homework 2: due Sunday, December 20</h2>
+<p class="lede">Your ideas, in your own words. Grown-ups can help you find the problem, but not think of ideas.</p>
+<div class="hw">
+<span class="due" style="justify-self:start">Bring to Meeting 2</span>
+<ol>
+<li><strong>Read the whole problem.</strong> We read Section A and rule B5 together. Finish sections B to I at home.</li>
+<li><strong>Bring three ideas for our own invented wonder.</strong> Imagine a secret 8th wonder nobody has heard of. What was it? Where was it? What was it trying to teach people?</li>
+<li><strong>Think about which 2 real wonders</strong> would be the most fun to bring to life. We lock in our two next time.</li>
+</ol>
+</div>
+</section>
+
+<style>
+.road{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.road li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding-bottom:22px;position:relative}
+.road li::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}
+.road li:last-child::before{display:none}
+.num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;color:#fff;font-size:1.2rem}
+.road h3{font-size:1.15rem;margin:8px 0 4px}
+.road p{margin:0;color:var(--muted)}
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);margin-left:8px}
+.note{background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:8px}
+</style>
+<section id="roadmap">
+<h2>Our road to the tournament</h2>
+<p class="lede">What we plan to cover at each meeting. More dates will be added here as we set them. Every meeting also starts with a quick Spontaneous practice problem.</p>
+<ol class="road">
+<li><div class="num" style="background:#C8553D">1</div><div><h3>Kickoff <span class="tag">Dec 5 · done</span></h3><p>How Odyssey works, our problem, wonder reports, homework, and a cardboard tower challenge.</p></div></li>
+<li><div class="num" style="background:#B8851A">2</div><div><h3>Lock in our wonders <span class="tag">Dec 20, 3:00 PM</span></h3><p>By the end, our 2 real wonders are locked in and we have started thinking about our own third wonder.</p></div></li>
+<li><div class="num" style="background:#1F8A8A">3</div><div><h3>Lock the story</h3><p>Who is our historian? For each wonder: the "wrong" lesson, the true lesson, and how it comes to life.</p></div></li>
+<li><div class="num" style="background:#6B4E9B">4</div><div><h3>Script and experiments</h3><p>Write a first script and pick roles. First baking soda experiments. Start our cost log (our budget is $145).</p></div></li>
+<li><div class="num" style="background:#3E8E41">5</div><div><h3>Build, part 1</h3><p>Start the three replicas and our ancient-style membership sign.</p></div></li>
+<li><div class="num" style="background:#2F6DB5">6</div><div><h3>Build, part 2</h3><p>Costumes and props. Pick our two free-choice Style items.</p></div></li>
+<li><div class="num" style="background:#C8553D">7</div><div><h3>First timed run-through</h3><p>The whole show in 8 minutes, including setup. Send in any rule questions before February 15, 2027.</p></div></li>
+<li><div class="num" style="background:#6B4E9B">8</div><div><h3>Dress rehearsals</h3><p>Practice in a 10 by 10 foot space. Fill out our forms: Style, Cost, Outside Assistance and Team List.</p></div></li>
+</ol>
+<div class="note"><strong>Key dates.</strong> Rule questions (clarifications) are due February 15, 2027. Our regional tournament date will be posted here once it is confirmed.</div>
+</section>
+
+<style>
+.deck{aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:var(--mast)}
+.deck iframe{width:100%;height:100%;border:0;display:block}
+</style>
+<section id="slides">
+<h2>Our slides</h2>
+<p class="lede">The mission guide we use at meetings. Click through it here, or <a href="https://drive.google.com/file/d/1iJ0I_03AftvK8dEzYHqv1kLNG0g6jima/view" target="_blank" rel="noopener">open it full screen</a>.</p>
+<div class="deck"><iframe src="https://drive.google.com/file/d/1iJ0I_03AftvK8dEzYHqv1kLNG0g6jima/preview" title="Team mission guide slides" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+</section>
+
+<style>
+.big{background:var(--mast);color:#fff;border-radius:14px;padding:24px;font-family:var(--display);font-size:clamp(1.3rem,4vw,1.7rem);line-height:1.3}
+.big em{font-style:normal;color:#EDB84A}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
+.card{background:var(--tint);border-radius:12px;padding:14px 16px}
+.card strong{display:block}
+.card span{color:var(--muted);font-size:.92rem}
+.flow{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:16px 0}
+.flow div{background:var(--tint);border-radius:12px;padding:14px 16px}
+.flow div::before{counter-increment:s;content:"Step " counter(s);display:block;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.warn{background:var(--gold);color:#1B2A49;border-radius:12px;padding:12px 16px;font-weight:700}
+h3.sub{font-size:1.2rem;margin:26px 0 4px}
+</style>
+<section id="mission">
+<h2>Our mission</h2>
+<p class="lede">The official problem and the 2026-27 Program Guide are the final word. This is our kid-friendly version.</p>
+<div class="big">Put on an 8-minute show where ancient wonders <em>wake up</em> and teach a historian what they <em>really</em> meant.</div>
+<h3 class="sub">How our show flows</h3>
+<div class="flow">
+<div><strong>Historian speaks</strong><br>Tells what people think each wonder teaches.</div>
+<div><strong>Wonders awaken</strong><br>All 3 wonders come to life. Fizz!</div>
+<div><strong>Wonders answer</strong><br>"That's not what we meant!" They give the true lessons.</div>
+<div><strong>Lesson learned</strong><br>The historian learns something new.</div>
+</div>
+<div class="warn">Order matters! The historian must speak first. Then the wonders wake up and correct the lessons.</div>
+<h3 class="sub">Our must-have list</h3>
+<div class="grid">
+<div class="card"><strong>A historian</strong><span>A teammate in costume</span></div>
+<div class="card"><strong>2 real wonders</strong><span>Chosen from the seven</span></div>
+<div class="card"><strong>1 invented wonder</strong><span>Our own creation, with tape used creatively</span></div>
+<div class="card"><strong>3 art replicas</strong><span>One for each wonder</span></div>
+<div class="card"><strong>An awakening scene</strong><span>All 3 wonders come alive</span></div>
+<div class="card"><strong>True lessons</strong><span>Told by the wonders</span></div>
+<div class="card"><strong>Baking soda effect</strong><span>ARM &amp; HAMMER, during an awakening</span></div>
+<div class="card"><strong>Ancient-style sign</strong><span>Our membership sign</span></div>
+</div>
+<h3 class="sub">The seven ancient wonders</h3>
+<div class="grid">
+<div class="card"><strong>Great Pyramid of Giza</strong><span>Egypt · giant stone tomb</span></div>
+<div class="card"><strong>Hanging Gardens of Babylon</strong><span>Iraq · gardens growing up high</span></div>
+<div class="card"><strong>Statue of Zeus at Olympia</strong><span>Greece · huge gold statue</span></div>
+<div class="card"><strong>Temple of Artemis at Ephesus</strong><span>Türkiye · enormous marble temple</span></div>
+<div class="card"><strong>Mausoleum at Halicarnassus</strong><span>Türkiye · fancy tomb for a ruler</span></div>
+<div class="card"><strong>Colossus of Rhodes</strong><span>Greece · giant bronze statue</span></div>
+<div class="card"><strong>Lighthouse of Alexandria</strong><span>Egypt · lit the way for ships</span></div>
+</div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:22px}
+.stat{background:var(--tint);border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-family:var(--display);font-size:2rem;line-height:1.1}
+.stat span{color:var(--muted);font-size:.9rem}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(120px,190px) 1fr 34px;gap:10px;align-items:center;font-size:.95rem}
+.bar i{display:block;height:18px;border-radius:5px;background:var(--teal)}
+.bar b{font-variant-numeric:tabular-nums;text-align:right}
+.pen{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+</style>
+<section id="points">
+<h2>Rules and points</h2>
+<p class="lede">The numbers that matter most, and where our 200 long-term points come from.</p>
+<div class="stats">
+<div class="stat"><b>8</b><span>minutes for setup and the whole show</span></div>
+<div class="stat"><b>$145</b><span>budget for all materials (baking soda is free)</span></div>
+<div class="stat"><b>10x10</b><span>feet of stage our show must fit in</span></div>
+<div class="stat"><b>15</b><span>minutes early at the site, with everything ready</span></div>
+</div>
+<div class="bars" role="list" aria-label="Maximum points by category">
+<div class="bar" role="listitem"><span>Our invented wonder</span><i style="width:100%"></i><b>45</b></div>
+<div class="bar" role="listitem"><span>Chosen wonder 1</span><i style="width:77.8%"></i><b>35</b></div>
+<div class="bar" role="listitem"><span>Chosen wonder 2</span><i style="width:77.8%"></i><b>35</b></div>
+<div class="bar" role="listitem"><span>The historian</span><i style="width:55.6%"></i><b>25</b></div>
+<div class="bar" role="listitem"><span>Baking soda effect</span><i style="width:55.6%"></i><b>25</b></div>
+<div class="bar" role="listitem"><span>Creativity of the show</span><i style="width:44.4%"></i><b>20</b></div>
+<div class="bar" role="listitem"><span>Quality of the show</span><i style="width:33.3%"></i><b>15</b></div>
+</div>
+<p style="margin:16px 0 0"><strong>Plus 50 Style points:</strong> creative tape in our wonder, our ancient-style sign, two things we choose, and how it all fits together (10 each). Spontaneous is worth another 100 on tournament day.</p>
+<h3 class="sub">Don't lose points</h3>
+<ul class="pen">
+<li>Going over 8 minutes: 1 point for every 2 seconds, up to 30</li>
+<li>Spending over $145: up to 30</li>
+<li>Getting outside help: up to 25 each time</li>
+<li>Missing or wrong membership sign: up to 5</li>
+<li>Bad sportsmanship, or ignoring what the problem asks for: up to 30 each</li>
+</ul>
+</section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.vid{margin:0;background:var(--mast);color:#fff;border-radius:12px;overflow:hidden}
+.frame{aspect-ratio:16/9;background:#000}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+.vid figcaption{padding:12px 16px 16px}
+.vid strong{display:block;font-family:var(--display);font-size:1.1rem;line-height:1.2}
+.vid span{font-size:.85rem;color:#C9D3E6}
+.vid a{color:#EDB84A}
+.ask{margin:18px 0 0;padding-left:20px}
+</style>
+<section id="videos">
+<h2>Watch real Odyssey shows</h2>
+<p class="lede">These teams solved different problems, so they show what a great performance looks like without giving away ideas for ours. Watch them right here.</p>
+<div class="vids">
+<figure class="vid"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/XqE5NB5ihUg" title="2025 world champions" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><strong>2025 world champions</strong><span>Martin Luther King Elementary, Edison NJ. Structure problem, grades 3 to 5. <a href="https://www.youtube.com/watch?v=XqE5NB5ihUg" target="_blank" rel="noopener">Open on YouTube</a></span></figcaption></figure>
+<figure class="vid"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/1IYhPcE8gvs" title="A space story skit" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><strong>A space story skit</strong><span>Connerton Elementary, 2025 World Finals. Performance problem, grades 3 to 5. <a href="https://www.youtube.com/watch?v=1IYhPcE8gvs" target="_blank" rel="noopener">Open on YouTube</a></span></figcaption></figure>
+<figure class="vid"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/8BRaceOeVNw" title="The OM-Mazing Race" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><strong>The OM-Mazing Race</strong><span>Baldwin Heights Elementary, 2025 World Finals. Vehicle problem, grades 3 to 5. <a href="https://www.youtube.com/watch?v=8BRaceOeVNw" target="_blank" rel="noopener">Open on YouTube</a></span></figcaption></figure>
+<figure class="vid"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/U56eTQEkggw" title="Pandora's Box" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><strong>Pandora's Box</strong><span>First place, 2015 World Finals. A Classics problem, like ours. <a href="https://www.youtube.com/watch?v=U56eTQEkggw" target="_blank" rel="noopener">Open on YouTube</a></span></figcaption></figure>
+<figure class="vid"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/CgSTqzV_IJw" title="A top creativity winner" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><strong>A top creativity winner</strong><span>Upper St. Clair, 2010 World Finals. First place and the Ranatra Fusca award. <a href="https://www.youtube.com/watch?v=CgSTqzV_IJw" target="_blank" rel="noopener">Open on YouTube</a></span></figcaption></figure>
+</div>
+<p style="margin:20px 0 0"><strong>While you watch, ask yourself:</strong></p>
+<ul class="ask"><li>What made you say "wow"?</li><li>How did they use costumes and props?</li><li>How did the show start and end?</li></ul>
+</section>
+
+<style>
+.past{background:var(--tint);border-radius:14px;padding:6px 20px}
+.past summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:1.2rem;padding:14px 0}
+.past summary span{font-family:var(--body);font-weight:400;font-size:.9rem;color:var(--muted);margin-left:8px}
+.past .agenda li{background:var(--paper)}
+.past h3.sub{margin-top:22px}
+.past p,.past ul{max-width:68ch}
+.past ul{padding-left:22px}
+.past blockquote{margin:10px 0 0;padding:12px 16px;background:var(--paper);border-radius:12px}
+.past blockquote p{margin:0}
+.past cite{display:block;font-style:normal;font-weight:700;margin-bottom:4px}
+.past .end{padding-bottom:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px;align-items:start}
+.shots img{width:100%;height:auto;border-radius:10px;display:block}
+</style>
+<section id="archive">
+<h2>Past meetings</h2>
+<p class="lede">Everything from our earlier meetings is kept here: what we did, the hands-on challenge, and the homework.</p>
+<details class="past">
+<summary>Meeting 1: Kickoff <span>Saturday, December 5, 2026</span></summary>
+<h3 class="sub" style="margin-top:4px">What we did</h3>
+<ol class="agenda" style="margin-top:10px">
+<li><div class="min">1</div><div><h3>How Odyssey works</h3><p>What Odyssey of the Mind is. Three scores: Long-term (200), Style (50) and Spontaneous (100). And the big rule: every idea is ours.</p></div></li>
+<li><div class="min">2</div><div><h3>Our problem</h3><p>We read Section A and rule B5 aloud, then went through our mission, the must-have list and how the points work.</p></div></li>
+<li><div class="min">3</div><div><h3>Wonder reports</h3><p>Team members shared what they learned about their assigned wonders.</p></div></li>
+<li><div class="min">4</div><div><h3>Next steps and homework</h3><p>Our road to the tournament, then Homework 2.</p></div></li>
+<li><div class="min">5</div><div><h3>Hands-on challenge</h3><p>We went out to the porch and built a tower together from cardboard and duct tape.</p></div></li>
+</ol>
+<h3 class="sub">The hands-on challenge</h3>
+<p>The challenge: build a tower using only cardboard and duct tape, working together as a team. Afterward we talked about what worked and what we would change.</p>
+<div class="shots"><img src="images/tower-build.jpg" alt="Two teammates pressing a cardboard panel onto the tower, which is held together with strips of black duct tape" loading="lazy"></div>
+<div class="two" style="margin-top:12px">
+<div class="can" style="background:var(--paper)"><h3>What worked well</h3><ul><li>Everybody took turns</li><li>Teammates supported each other, holding the panels while others taped</li></ul></div>
+<div class="cant" style="background:var(--paper)"><h3>What could be better</h3><ul><li>We spent a lot of time cutting duct tape</li><li>Next time: cut lots of strips first and stick them on a spare piece of cardboard, ready to grab</li></ul></div>
+</div>
+<h3 class="sub">Homework 1</h3>
+<p>Each of us was assigned one of the Seven Wonders and prepared a short 2-minute talk in our own words, with no slides, covering:</p>
+<ul>
+<li>What was it, and where?</li>
+<li>Who built it, and why?</li>
+<li>What happened to it?</li>
+<li>One surprising fact</li>
+<li>A drawing or printed picture to show</li>
+</ul>
+<p><strong>Wonders assigned:</strong> Great Pyramid of Giza, Lighthouse of Alexandria, Colossus of Rhodes, Hanging Gardens of Babylon, Temple of Artemis at Ephesus, Statue of Zeus at Olympia.</p>
+<h3 class="sub">Our reports</h3>
+<p>These are the team's own words, typed up from the handwritten pages with spelling tidied.</p>
+<blockquote><cite>The Pyramids of Giza</cite><p>The pyramids of Giza are ancient royal tombs built around 2600 to 2500 BCE for Egyptian pharaohs. It is located on the Giza plateau near Cairo, Egypt. They include the Great Pyramid and the Sphinx, and remain a UNESCO World Heritage site. Paid Egyptian workers, not slaves, built the Giza Pyramids. The pyramids were giant tombs meant to protect the kings' bodies and help their spirits reach the afterlife. Over 4,500 years, the Giza Pyramids lost their limestone casing to earthquakes and stone reuse, and sand buried parts of the complex, but they survived and are now protected. The Great Pyramid was the world's tallest human-made structure for nearly 4,000 years, until England's Lincoln Cathedral surpassed it around 1311 CE.</p><div class="shots"><img src="images/report-pyramids.jpg" alt="The handwritten report on the Pyramids of Giza" loading="lazy"><img src="images/drawing-pyramids.jpg" alt="A marker drawing of three pyramids, a palm tree and the sun" loading="lazy"></div></blockquote>
+<blockquote><cite>The Lighthouse of Alexandria</cite><p>Did you know that the Lighthouse of Alexandria was the first man-made lighthouse? It was built on Pharos island, in the city of Alexandria in Egypt, by Sostratus of Cnidus. It was built to guide ships carrying goods through shallow water at night. By the 1300s, earthquakes totally destroyed the lighthouse. The Lighthouse of Alexandria was 350 feet tall. There is a myth that the lighthouse used its fire-based lighting to burn enemy ships.</p><p style="margin-top:8px;color:var(--muted)">Shown with a printed picture of the lighthouse and its harbor.</p><div class="shots"><img src="images/report-lighthouse.jpg" alt="The handwritten report on the Lighthouse of Alexandria" loading="lazy"></div></blockquote>
+<p class="end" style="color:var(--muted)">More reports will be added here as they are typed up.</p>
+</details>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.can,.cant{border-radius:12px;padding:16px;background:var(--tint)}
+.can h3{color:var(--teal)} .cant h3{color:var(--coral)}
+.two ul{margin:8px 0 0;padding-left:20px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.85rem}
+</style>
+<section id="grownups" style="border-bottom:0">
+<h2>For grown-ups: every idea is theirs</h2>
+<p class="lede">Odyssey requires that the team does all of the work. Help from adults is called outside assistance and costs the team up to 25 points each time.</p>
+<div class="two">
+<div class="can"><h3>Grown-ups can</h3><ul><li>Ask open questions</li><li>Teach a skill, such as sewing or using a tool safely</li><li>Keep everyone safe</li><li>Drive, shop from the team's list, and bring snacks</li></ul></div>
+<div class="cant"><h3>Grown-ups can't</h3><ul><li>Suggest ideas for the show</li><li>Write or fix lines in the script</li><li>Build, paint, sew or repair anything</li><li>Solve the team's problems for them</li></ul></div>
+</div>
+</section>
+
+</main>
+<footer><div class="wrap">Kid-friendly summary of Odyssey of the Mind 2026-27 Problem 3. The official problem and the Program Guide always win. Odyssey of the Mind is a registered trademark of Creative Competitions, Inc.</div></footer>
+</body>
+</html>
