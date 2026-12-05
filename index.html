@@ -275,14 +275,17 @@ h3.sub{font-size:1.2rem;margin:26px 0 4px}
 .past blockquote p{margin:0}
 .past cite{display:block;font-style:normal;font-weight:700;margin-bottom:4px}
 .past .end{padding-bottom:16px}
+.past .hint{float:right;font-size:.8rem;color:var(--teal);font-weight:700}
+.past .hint::after{content:"Tap to show"}
+.past[open] .hint::after{content:"Tap to hide"}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px;align-items:start}
 .shots img{width:100%;height:auto;border-radius:10px;display:block}
 </style>
 <section id="archive">
 <h2>Past meetings</h2>
 <p class="lede">Everything from our earlier meetings is kept here: what we did, the hands-on challenge, and the homework.</p>
-<details class="past">
-<summary>Meeting 1: Kickoff <span>Saturday, December 5, 2026</span></summary>
+<details class="past" open>
+<summary>Meeting 1: Kickoff <span>Saturday, December 5, 2026</span><span class="hint"></span></summary>
 <h3 class="sub" style="margin-top:4px">What we did</h3>
 <ol class="agenda" style="margin-top:10px">
 <li><div class="min">1</div><div><h3>How Odyssey works</h3><p>What Odyssey of the Mind is. Three scores: Long-term (200), Style (50) and Spontaneous (100). And the big rule: every idea is ours.</p></div></li>
