@@ -57,6 +57,12 @@ nav a:hover{background:#2A3C63}
 .when b{display:block;font-family:var(--display);font-size:1.3rem;line-height:1.2}
 .when span{font-size:.8rem;color:#C9D3E6}
 .plan{margin:0;padding-left:22px;display:grid;gap:6px}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:12px;border:1px solid var(--line);background:var(--mast);scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 100%;width:100%;height:auto;scroll-snap-align:start;display:block}
+.stripnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+.stripnav button{background:var(--mast);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:700 .95rem var(--body);cursor:pointer}
+.stripnav span{color:var(--muted);font-variant-numeric:tabular-nums}
 </style>
 <section id="next">
 <span class="due">Coming up</span>
@@ -66,16 +72,29 @@ nav a:hover{background:#2A3C63}
 <div><span>Date</span><b>Sunday, December 20, 2026</b></div>
 <div><span>Time</span><b>3:00 PM</b></div>
 </div>
-<div class="hw">
-<strong>What we will do</strong>
-<ul class="plan">
-<li>Warm up with a quick Spontaneous problem</li>
-<li>Share our three ideas for an invented wonder</li>
-<li>Talk through the seven wonders and lock in our two</li>
-<li>Start shaping our own third wonder</li>
-</ul>
-<p style="margin:0">Come with Homework 2 done. It is the next thing on this page.</p>
-</div>
+<h3 class="sub" style="margin-top:6px">Our timeline</h3>
+<ol class="agenda" style="margin-top:10px">
+<li><div class="min">3:00<small>5 min</small></div><div><h3>Warm up</h3><p>A quick Spontaneous problem to get our brains going.</p></div></li>
+<li><div class="min">3:05<small>7 min</small></div><div><h3>Learn the scorecard</h3><p>A fair way to choose when there are rules to follow. We practice on a silly example, then write our own rules for the wonders.</p></div></li>
+<li><div class="min">3:12<small>20 min</small></div><div><h3>The Wonder Draft</h3><p>Three rounds take us from seven wonders to our two: a sticker vote, our scorecard, and the Myth Test.</p></div></li>
+<li><div class="min">3:32<small>13 min</small></div><div><h3>Pitch our own wonder</h3><p>Everyone shares their three ideas, 30 seconds each: name it, draw it, wake it.</p></div></li>
+<li><div class="min">3:45<small>10 min</small></div><div><h3>Yes, and...</h3><p>We build on each other's ideas, vote with stickers, and look for mash-ups. We leave with a top 3.</p></div></li>
+<li><div class="min">3:55<small>5 min</small></div><div><h3>Recap and homework</h3><p>What we locked in today, and what to bring next time.</p></div></li>
+</ol>
+<p style="margin:14px 0 0">Come with Homework 2 done. It is the next thing on this page.</p>
+<h3 class="sub">Slides for this meeting</h3>
+<p style="margin:4px 0 12px;max-width:65ch">Swipe or use the arrows to flip through all 13 slides, or <a href="slides/meeting-2/wonder-draft-meeting-2.pptx" download>download the PowerPoint</a>.</p>
+<div class="strip" id="m2strip" tabindex="0" aria-label="Meeting 2 slides"><img src="slides/meeting-2/slide-01.jpg" alt="Title slide: The Wonder Draft, Meeting 2" width="1280" height="720"><img src="slides/meeting-2/slide-02.jpg" alt="Today's mission: warm up, learn the tool, the Wonder Draft, our own wonder" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-03.jpg" alt="Spontaneous warm-up: a statue wakes up after 2,000 years. What is the first thing it says?" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-04.jpg" alt="The scorecard: a practice grid for choosing one team snack by scoring each rule with 1, 2 or 3 fingers" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-05.jpg" alt="What must our wonders be able to do? Five blank rule cards for the team to fill in" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-06.jpg" alt="The Wonder Draft in three rounds: from 7 wonders to 4, to 3, to 2" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-07.jpg" alt="Round 1, sticker vote: the seven wonders, 3 stickers each, top 4 move on" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-08.jpg" alt="Round 2, score the final four: read a rule, fingers up, add it up, top 3 move on" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-09.jpg" alt="Round 3, the Myth Test: the Historian says something wrong and the Wonder wakes up to set it straight" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-10.jpg" alt="Lock it in: spaces for Wonder 1, Wonder 2 and a backup" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-11.jpg" alt="Pitch your wonder in 30 seconds: name it, draw it, wake it" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-12.jpg" alt="From many ideas to our top 3: Yes and, sticker vote, mash-up" width="1280" height="720" loading="lazy"><img src="slides/meeting-2/slide-13.jpg" alt="Homework: draw our top 3 ideas and score them with our scorecard" width="1280" height="720" loading="lazy"></div>
+<div class="stripnav"><button type="button" id="m2prev" aria-label="Previous slide">&larr; Back</button><span id="m2count" aria-live="polite">1 / 13</span><button type="button" id="m2next" aria-label="Next slide">Next &rarr;</button></div>
+<script>
+(function(){var s=document.getElementById('m2strip'),c=document.getElementById('m2count'),n=s.children.length;
+function cur(){return Math.round(s.scrollLeft/s.clientWidth)}
+function go(i){i=Math.max(0,Math.min(n-1,i));s.scrollTo({left:i*s.clientWidth,behavior:'smooth'})}
+document.getElementById('m2prev').onclick=function(){go(cur()-1)};
+document.getElementById('m2next').onclick=function(){go(cur()+1)};
+s.addEventListener('scroll',function(){c.textContent=(cur()+1)+' / '+n});
+s.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur()+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(cur()-1);e.preventDefault()}});})();
+</script>
 </section>
 
 <style>
